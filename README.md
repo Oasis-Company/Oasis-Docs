@@ -6,6 +6,17 @@ Welcome to the comprehensive technical documentation for all repositories under 
 
 ---
 
+## 📚 Quick Navigation
+
+| Document | Description |
+|----------|-------------|
+| [🏗️ System Architecture](./ARCHITECTURE.md) | High-level architecture diagrams and data flows |
+| [📖 Glossary](./GLOSSARY.md) | Terms, acronyms, and concepts used across the ecosystem |
+| [📋 Changelog](./CHANGELOG.md) | Latest updates and repository status |
+| [📂 Repository Index](#-repository-overview) | Complete list of all documented repositories |
+
+---
+
 ## 🌐 About Oasis Company
 
 Oasis Company is building **the Oasisverse** — a decentralized metaverse ecosystem powered by AI, 3D engines, and novel ontological frameworks. The organization's technology stack spans identity infrastructure, 3D rendering, world reconstruction, AI agents, and autonomous engineering.
@@ -161,7 +172,8 @@ Organization governance, IP, and placeholder repositories.
 | Metric | Count |
 |--------|-------|
 | **Total repositories documented** | 41 |
-| **Total documentation files created** | 56 |
+| **Total documentation files created** | 59 |
+| **Architecture & glossary files** | 2 |
 | **Repos with full docs** (README + getting-started + contributing) | 8 |
 | **Repos with README + getting-started** | 5 |
 | **Repos with README only** | 28 |

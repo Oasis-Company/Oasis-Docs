@@ -3,7 +3,9 @@
 > **A next-generation 3D engine** — Generate virtual worlds from natural language and real-world captures.
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://github.com/Oasis-Company/AMAR-Engine)
-[![License](https://img.shields.io/badge/License-NOASSERTION-blue)](https://github.com/Oasis-Company/AMAR-Engine)
+[![C++](https://img.shields.io/badge/C++-19.8%25-00599C?logo=c%2B%2B&logoColor=white)](https://github.com/Oasis-Company/AMAR-Engine)
+[![Commits](https://img.shields.io/badge/Commits-356+-blue)](https://github.com/Oasis-Company/AMAR-Engine/commits/main)
+[![License](https://img.shields.io/badge/License-GPL--3.0-blue)](https://github.com/Oasis-Company/AMAR-Engine)
 
 ---
 
@@ -12,6 +14,19 @@
 AMAR Engine (AME) is the **central orchestrating engine** of the Oasis ecosystem. It generates virtual worlds from both natural language descriptions and real-world captures, serving as a decentralized operating system for virtual reality where the physical behavior of objects is governed by a unique **Metaclass** composition system.
 
 Unlike NeRF or 3DGS, AME generates **true geometric meshes** — every asset is a "solid" entity compatible with standard 3D environments.
+
+> 💡 **Vision**: "Pick the right direction, create miracles; it is not as difficult as reaching the heavens." — ceaserzhao
+
+---
+
+## 📊 Repository Stats
+
+| Metric | Value |
+|--------|-------|
+| **Language** | TypeScript 78.4%, C++ 19.8%, JavaScript 1.4% |
+| **Commits** | 356+ |
+| **License** | GPL-3.0 |
+| **Status** | Prototype v0.1 |
 
 ## Architecture
 

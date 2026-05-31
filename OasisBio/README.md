@@ -5,6 +5,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://github.com/Oasis-Company/OasisBio)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js&logoColor=white)](https://github.com/Oasis-Company/OasisBio)
 [![MIT](https://img.shields.io/badge/License-MIT-green)](https://github.com/Oasis-Company/OasisBio)
+[![Commits](https://img.shields.io/badge/Commits-353+-blue)](https://github.com/Oasis-Company/OasisBio/commits/main)
 
 🌐 **Live**: [oasisbio.oasiscompany.org](https://oasisbio.oasiscompany.org)
 
@@ -12,7 +13,21 @@
 
 ## Overview
 
+**The AI era needs a new identity layer.** Every time you use a new AI assistant, you re-explain who you are. OasisBio fixes this — create your structured identity once, let machines understand you everywhere.
+
 OasisBio is an **open identity context infrastructure for the AI era**. Users create their identity context once and use it everywhere — eliminating the need to reintroduce themselves to every new AI system. It provides structured, machine-readable identity profiles that AI assistants and applications can instantly understand.
+
+---
+
+## 📊 Repository Stats
+
+| Metric | Value |
+|--------|-------|
+| **Source Code** | ~71K lines across 222 files |
+| **API Endpoints** | 53 REST routes |
+| **Database Models** | 23 Prisma models |
+| **Commits** | 353+ |
+| **License** | MIT |
 
 ## Architecture
 

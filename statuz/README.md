@@ -5,14 +5,29 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://github.com/Oasis-Company/statuz)
 [![npm](https://img.shields.io/badge/npm-@statuz/statuz-CB3837?logo=npm&logoColor=white)](https://www.npmjs.com/package/@statuz/statuz)
 [![VS Code](https://img.shields.io/badge/VS_Code-Extension-007ACC?logo=visualstudiocode&logoColor=white)](https://open-vsx.org/extension/statuz)
+[![Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue)](https://github.com/Oasis-Company/statuz)
+[![Commits](https://img.shields.io/badge/Commits-27+-blue)](https://github.com/Oasis-Company/statuz/commits/main)
 
 ---
 
 ## Overview
 
+**Memory lets an AI remember the past. Statuz lets an AI understand where it stands, what matters now, and when human direction must be renewed.**
+
 Statuz provides an open, verifiable, extensible stack for expressing **who an agent is, what it is doing, what progress has been made, what relations exist, and when human direction is needed**. It is the missing "situated alignment layer" between memory, tools, skills, projects, and multi-agent systems.
 
 > Statuz is **not** a memory database — it is a compact runtime status protocol.
+
+---
+
+## 📊 Repository Stats
+
+| Metric | Value |
+|--------|-------|
+| **Version** | 0.5.0 |
+| **Commits** | 27+ |
+| **License** | Apache-2.0 |
+| **Maintainer** | ceaserzhao ([@zbbsdsb](https://github.com/zbbsdsb)) from Oasis Company |
 
 ## Three-Layer Architecture
 
