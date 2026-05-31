@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"a3c6b17dfd2def37","x":-804,"y":167,"width":250,"height":60,"color":"#762d2d","type":"text","text":"OasisSinLab"},
+		{"id":"5e568e324464e64a","x":-380,"y":-80,"width":250,"height":60,"color":"5","type":"text","text":"Oasis Company"}
+	],
+	"edges":[
+		{"id":"1f891ce786bfa7cf","fromNode":"5e568e324464e64a","fromSide":"bottom","toNode":"a3c6b17dfd2def37","toSide":"top"}
+	]
+}
