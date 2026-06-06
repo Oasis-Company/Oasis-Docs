@@ -67,7 +67,7 @@ AI models, frameworks, and research tools.
 
 | Repository | Description | Language | Docs |
 |------------|-------------|----------|------|
-| [**SpatialLM**](./SpatialLM/) | 3D LLM for structured indoor modeling (NeurIPS 2025) | Python | [README](./SpatialLM/README.md) · [Getting Started](./SpatialLM/getting-started.md) |
+| [**SpatialLM**](./SpatialLM/) | 3D LLM for structured indoor modeling (NeurIPS 2025) | Python | [README](./SpatialLM/README.md) · [Getting Started](./SpatialLM/getting-started.md) · [Contributing](./SpatialLM/contributing.md) |
 | [**ASI-Evolve**](./ASI-Evolve/) | Autonomous research framework — knowledge→hypothesis→experiment loop | Python | [README](./ASI-Evolve/README.md) |
 | [**Oasis_DGM**](./Oasis_DGM/) | Darwin Gödel Machine — self-improving coding agent | Python | [README](./Oasis_DGM/README.md) |
 | [**OasisDepthseeker**](./OasisDepthseeker/) | Depth Anything V2 — monocular depth estimation (NeurIPS 2024) | Python | [README](./OasisDepthseeker/README.md) |
@@ -81,8 +81,8 @@ Object definition protocols and frameworks.
 
 | Repository | Description | Language | Docs |
 |------------|-------------|----------|------|
-| [**Metaclass**](./Metaclass/) | Cognitive-Physical Unified Field Theory for Digital Universes | TypeScript | [README](./Metaclass/README.md) · [Contributing](./Metaclass/contributing.md) |
-| [**metaclass-prototype**](./metaclass-prototype/) | Cross-language Metaclass reference implementation (6 languages) | C++, Java, Python, Rust, Swift, TS | [README](./metaclass-prototype/README.md) |
+| [**Metaclass**](./Metaclass/) | Cognitive-Physical Unified Field Theory for Digital Universes | TypeScript | [README](./Metaclass/README.md) · [Getting Started](./Metaclass/getting-started.md) · [Contributing](./Metaclass/contributing.md) |
+| [**metaclass-prototype**](./metaclass-prototype/) | Cross-language Metaclass reference implementation (6 languages) | C++, Java, Python, Rust, Swift, TS | [README](./metaclass-prototype/README.md) · [Getting Started](./metaclass-prototype/getting-started.md) · [Contributing](./metaclass-prototype/contributing.md) |
 
 ### 🤖 Agent Platforms
 
@@ -121,6 +121,9 @@ Organization governance, IP, and placeholder repositories.
 | [**Oasis-Company-IP-lib**](./Oasis-Company-IP-lib/) | Intellectual property library | [README](./Oasis-Company-IP-lib/README.md) |
 | [**Oasis-Kiro-Power**](./Oasis-Kiro-Power/) | Placeholder repository | [README](./Oasis-Kiro-Power/README.md) |
 | [**Deo-Series**](./Deo-Series/) | Placeholder repository | [README](./Deo-Series/README.md) |
+| [**.github**](./.github/) | Organization configuration — community health files, issue templates, security | [README](./.github/README.md) |
+| [**CEO_peofile**](./CEO_peofile/) | Founder profile — Ceaser Zhao, organizations and technical background | [README](./CEO_peofile/README.md) |
+| [**Oasis-Docs**](./Oasis-Docs/) | This repository — comprehensive documentation for all 44 Oasis-Company repos | [README](./Oasis-Docs/README.md) |
 
 ---
 
@@ -171,13 +174,13 @@ Organization governance, IP, and placeholder repositories.
 
 | Metric | Count |
 |--------|-------|
-| **Total repositories documented** | 41 |
-| **Total documentation files created** | 59 |
-| **Architecture & glossary files** | 2 |
-| **Repos with full docs** (README + getting-started + contributing) | 8 |
+| **Total repositories documented** | 44 |
+| **Total documentation files created** | 80+ |
+| **Architecture, glossary & changelog files** | 3 |
+| **Repos with full docs** (README + getting-started + contributing) | 14 |
 | **Repos with README + getting-started** | 5 |
-| **Repos with README only** | 28 |
-| **Skipped repos** | 3 (.github, CEO_peofile, Oasis-Docs) |
+| **Repos with README + API docs** | 1 |
+| **Repos with README only** | 24 |
 
 ### Repos by Category
 
@@ -190,7 +193,7 @@ Organization governance, IP, and placeholder repositories.
 | Ontology | 2 | Original, conceptual |
 | Agent Platforms | 5 | All forks |
 | Web & Tools | 8 | Mixed |
-| Governance & Misc | 4 | All placeholder/early |
+| Governance & Misc | 7 | Placeholder, config, and profile repos |
 
 ---
 
